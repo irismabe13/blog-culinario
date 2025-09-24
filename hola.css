@@ -1,0 +1,75 @@
+li{
+  color:rgb(228, 181, 188);
+  font-size: 15px;
+}
+a{
+  text-decoration: none;
+  color: rgb(209, 130, 142);
+  font-size: 20px;
+}
+nav{
+  text-align:center;
+
+}
+h1 {
+    color: rgb(250, 164, 178);
+    font-size: 54px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(to bottom, rgb(228, 207, 228));
+    color: pink;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+.sobremi {
+    border: 2px solid #9E1374;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 0 20px rgba(236, 120, 217, 0.5);
+}
+.descripcion {
+    border: 1px solid #be509d;
+    border-radius: 8px;
+    padding: 15px 10px;
+    min-width: 90px;
+    box-shadow: 0 10 10px rgba(219, 157, 209, 0.3);
+    background-color: antiquewhite;
+}
+.titulo {
+    border-radius: 8px;
+    padding: 15px 10px;
+    min-width: 90px;
+   background-color: antiquewhite;
+}
+p {
+  text-decoration: none;
+  color: rgb(209, 130, 142);
+  font-size: 20px;
+}
+.hola {
+  border-radius: 8px;
+    padding: 15px 10px;
+    min-width: 90px;
+   background-color: rgb(255, 226, 187);
+}
+.holaa {
+  border-radius: 8px;
+    padding: 15px 10px;
+    min-width: 90px;
+   background-color: rgb(255, 226, 187);
+}
+.holaaa {
+  border-radius: 8px;
+    padding: 15px 10px;
+    min-width: 90px;
+   background-color: rgb(255, 226, 187);
+}
